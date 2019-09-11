@@ -1,4 +1,3 @@
-# Josh's Tech Journal
 ## Course Journals
 * NET150-S19
 
